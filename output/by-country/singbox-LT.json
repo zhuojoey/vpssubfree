@@ -5,22 +5,21 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 01 - xiaohe",
-      "server": "my-kajang-01.822997.xyz",
-      "server_port": 50022,
-      "uuid": "31860780-52e5-4778-883f-899b6a478a0e",
-      "flow": "xtls-rprx-vision",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 01 - xiaohe",
+      "server": "13.141.36.121",
+      "server_port": 443,
+      "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
       "tls": {
         "enabled": true,
-        "server_name": "apple.com",
+        "server_name": "bdc5a0t.lt1.h1clayd.click",
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "o6_4HHC06qJ9MF1Yzion8DfUR61ssZHD1OfQ0vIfPGs",
-          "short_id": "0e27c135"
+          "public_key": "I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo",
+          "short_id": "0b7a02ad3ef5b4e3"
         }
       }
     },
@@ -29,14 +28,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇲🇾 马来西亚 (Malaysia) 01 - xiaohe"
+        "🇱🇹 立陶宛 (Lithuania) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇲🇾 马来西亚 (Malaysia) 01 - xiaohe"
+        "🇱🇹 立陶宛 (Lithuania) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
