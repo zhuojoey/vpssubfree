@@ -23,8 +23,7 @@
       "uuid": "44e4b174-fc3d-44da-94c5-4ef12ddedd33",
       "security": "auto",
       "transport": {
-        "type": "ws",
-        "path": "/"
+        "type": "ws"
       }
     },
     {
