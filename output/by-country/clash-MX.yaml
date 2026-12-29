@@ -12,7 +12,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇲🇽 墨西哥 (Mexico) 02 - xiaohe
-  server: 151.242.20.34
+  server: 151.242.20.7
   port: 52014
   udp: true
   type: vless
@@ -25,7 +25,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇲🇽 墨西哥 (Mexico) 03 - xiaohe
-  server: 151.242.20.7
+  server: 151.242.20.34
   port: 52014
   udp: true
   type: vless
